@@ -57,7 +57,7 @@ WORK_DIR = Path(os.path.dirname(OUTPUT_FILE))
 DOWNLOAD_DIR = WORK_DIR / "download"
 LOG_DIR = WORK_DIR / "log"
 
-TE_HOST = "10.42.80.218"
+TE_HOST = "IP"
 TE_PORT = 22
 TE_USER = os.environ.get("TE_USER", "")
 TE_PASS = os.environ.get("TE_PASS", "")
